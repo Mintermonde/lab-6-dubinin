@@ -1,0 +1,14 @@
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\bin\Debug\net9.0\Lab6-real.exe
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\bin\Debug\net9.0\Lab6-real.deps.json
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\bin\Debug\net9.0\Lab6-real.runtimeconfig.json
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\bin\Debug\net9.0\Lab6-real.dll
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\bin\Debug\net9.0\Lab6-real.pdb
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\Lab6-real.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\Lab6-real.AssemblyInfoInputs.cache
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\Lab6-real.AssemblyInfo.cs
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\Lab6-real.csproj.CoreCompileInputs.cache
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\Lab6-real.dll
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\refint\Lab6-real.dll
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\Lab6-real.pdb
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\Lab6-real.genruntimeconfig.cache
+C:\Users\h123\source\repos\Lab6-real\Lab6-real\obj\Debug\net9.0\ref\Lab6-real.dll

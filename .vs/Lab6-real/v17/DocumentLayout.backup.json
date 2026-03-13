@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\h123\\source\\repos\\Lab6-real\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E81D3FB-182C-48AE-83CE-D9D6A8BEC2DC}|Lab6-real\\Lab6-real.csproj|c:\\users\\h123\\source\\repos\\lab6-real\\lab6-real\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E81D3FB-182C-48AE-83CE-D9D6A8BEC2DC}|Lab6-real\\Lab6-real.csproj|solutionrelative:lab6-real\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\h123\\source\\repos\\Lab6-real\\Lab6-real\\Program.cs",
+              "RelativeDocumentMoniker": "Lab6-real\\Program.cs",
+              "ToolTip": "C:\\Users\\h123\\source\\repos\\Lab6-real\\Lab6-real\\Program.cs",
+              "RelativeToolTip": "Lab6-real\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T07:44:30.25Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
